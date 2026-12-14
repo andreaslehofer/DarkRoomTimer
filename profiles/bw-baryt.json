@@ -11,9 +11,6 @@
     { "name": "Entwickler", "canister": 1, "duration_s": 100,  "stock_perc": 10.0 },
     { "name": "Stoppbad",   "canister": 2, "duration_s": 30,  "stock_perc": 5.0  },
     { "name": "Fixierer",   "canister": 3, "duration_s": 240,  "stock_perc": 100.0 },
-    { "name": "Zwischenwässern",  "canister": 4, "duration_s": 300},
-    { "name": "Selentoner (opt)",  "canister": 5, "duration_s": 120},
-    { "name": "Washaid",  "canister": 6, "duration_s": 600, "stock_perc": 20.0},
-    { "name": "Schlußwässerung",  "canister": 7, "duration_s": 1800}
+    { "name": "Schlußwässerung (Durchfluss)",  "canister": 4, "duration_s": 900}
   ]
 }
