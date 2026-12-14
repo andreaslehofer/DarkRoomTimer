@@ -8,7 +8,7 @@
       { "name": "große Tassen",  "rpm": 50, "volume": 1500 }
    ],
   "steps": [
-    { "name": "Selentoner (opt)",  "canister": 5, "duration_s": 240, "stock_perc": 5.0},
+    { "name": "Selentoner",  "canister": 5, "duration_s": 240, "stock_perc": 5.0},
     { "name": "Zwischenwässern",  "canister": 4, "duration_s": 60},
     { "name": "Washaid",  "canister": 6, "duration_s": 600, "stock_perc": 20.0},
     { "name": "Schlußwässerung",  "canister": 7, "duration_s": 1800}
